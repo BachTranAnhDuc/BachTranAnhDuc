@@ -5,7 +5,7 @@
 
 I am a full-stack developer. At work I build web interfaces, and in my own time I build the tools I use every day.
 
-**Now:** Frontend Developer at NLT Group
+**Now:** working at Nexpando
 
 ### Projects
 
